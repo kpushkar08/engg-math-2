@@ -63,6 +63,7 @@ gcc 04_higher_order_ode.c -o higher_order_ode -lm
 Released under the MIT License.
 
 - Iteration note 3
+- Iteration note 4
 - Iteration note 8
 - Iteration note 10
 - Iteration note 13
